@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>仓储规划实训报告 - 电子商务物流管理</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* 项目报告页面专用样式 */
+        .report-container {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .report-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid #1E88E5;
+        }
+        
+        .report-title {
+            font-size: 2rem;
+            color: #1E88E5;
+            margin-bottom: 0.5rem;
+        }
+        
+        .report-meta {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 0.5rem;
+        }
+        
+        .report-section {
+            margin-bottom: 2rem;
+        }
+        
+        .report-section h3 {
+            color: #1E88E5;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid #1E88E5;
+            padding-left: 1rem;
+        }
+        
+        .report-section h4 {
+            color: #333;
+            font-size: 1.2rem;
+            margin-bottom: 0.8rem;
+            margin-top: 1.5rem;
+        }
+        
+        .report-content {
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+        
+        .report-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+        
+        .report-table th,
+        .report-table td {
+            border: 1px solid #ddd;
+            padding: 0.8rem;
+            text-align: left;
+        }
+        
+        .report-table th {
+            background-color: #F5F7FA;
+            color: #333;
+            font-weight: bold;
+        }
+        
+        .report-table tr:nth-child(even) {
+            background-color: #F9FAFC;
+        }
+        
+        .report-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .report-highlight {
+            background-color: #FFF8E1;
+            padding: 1rem;
+            border-left: 4px solid #FF9800;
+            margin: 1rem 0;
+            border-radius: 0 4px 4px 0;
+        }
+        
+        .report-conclusion {
+            background-color: #E3F2FD;
+            padding: 1.5rem;
+            border-radius: 4px;
+            margin: 2rem 0;
+        }
+        
+        .report-conclusion h3 {
+            color: #1565C0;
+            border-left-color: #1565C0;
+        }
+        
+        .back-btn {
+            display: inline-block;
+            background-color: #1E88E5;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 1rem;
+            transition: background-color 0.3s;
+        }
+        
+        .back-btn:hover {
+            background-color: #1565C0;
+        }
+        
+        @media (max-width: 768px) {
+            .report-container {
+                padding: 1rem;
+            }
+            
+            .report-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1>电子商务物流管理</h1>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="syllabus.html">教学大纲</a></li>
+                        <li><a href="resources.html">学习资源</a></li>
+                        <li><a href="assignments.html">作业与测验</a></li>
+                        <li><a href="discussion.html">互动讨论</a></li>
+                        <li><a href="grades.html">成绩查询</a></li>
+                        <li><a href="calendar.html">课程日历</a></li>
+                        <li><a href="projects.html">项目展示</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="report">
+            <div class="container">
+                <div class="report-container">
+                    <div class="report-header">
+                        <h1 class="report-title">仓储规划实训报告</h1>
+                        <div class="report-meta">班级：电商1班 | 作者：张三 | 指导老师：李菁</div>
+                        <div class="report-meta">提交日期：2025年3月25日 | 实训周次：第5周</div>
+                    </div>
+
+                    <div class="report-section">
+                        <h3>摘要</h3>
+                        <div class="report-content">
+                            <p>本实训报告针对小型电商企业的仓储布局设计与优化方案进行了研究。以某虚拟电商企业为例，通过对其业务流程、订单结构和仓储现状的分析，设计了一套适合其发展需求的仓储布局方案。</p>
+                            <p>方案采用了分区管理、ABC分类法和动线优化等策略，旨在提高仓储空间利用率、降低作业成本和提升订单处理效率。通过模拟运行和数据分析，证明了该方案能够有效提升企业的仓储管理水平。</p>
+                        </div>
+                    </div>
+
+                    <div class="report-section">
+                        <h3>一、实训背景</h3>
+                        <div class="report-content">
+                            <p>随着电子商务的快速发展，仓储管理作为物流链中的关键环节，对企业的运营效率和客户满意度具有重要影响。小型电商企业由于资源有限，往往面临仓储空间不足、作业效率低下等问题。</p>
+                            <p>本次实训以一家主营家居用品的小型电商企业为研究对象，该企业目前拥有500平方米的仓储空间，日订单量约100-150单，主要销售家具、家居装饰和厨房用品等产品。通过实地调研和数据分析，发现企业存在以下问题：</p>
+                            <ul>
+                                <li>仓储空间利用率低，仅为60%左右</li>
+                                <li>产品分类不明确，寻找货物时间长</li>
+                                <li>作业动线不合理，导致员工行走距离过长</li>
+                                <li>库存管理混乱，经常出现缺货或积压现象</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="report-section">
+                        <h3>二、方案设计</h3>
+                        <h4>2.1 仓储分区规划</h4>
+                        <div class="report-content">
+                            <p>根据企业的业务特点和产品属性，将仓储空间划分为以下区域：</p>
+                            <table class="report-table">
+                                <thead>
+                                    <tr>
+                                        <th>区域名称</th>
+                                        <th>面积占比</th>
+                                        <th>功能说明</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>收货区</td>
+                                        <td>10%</td>
+                                        <td>接收供应商送来的货物，进行验收和初检</td>
+                                    </tr>
+                                    <tr>
+                                        <td>存储区</td>
+                                        <td>55%</td>
+                                        <td>存放各类商品，分为A、B、C三个存储区域</td>
+                                    </tr>
+                                    <tr>
+                                        <td>拣货区</td>
+                                        <td>20%</td>
+                                        <td>进行订单拣选作业的区域，采用流利式货架</td>
+                                    </tr>
+                                    <tr>
+                                        <td>复核包装区</td>
+                                        <td>10%</td>
+                                        <td>对拣选的商品进行复核和包装</td>
+                                    </tr>
+                                    <tr>
+                                        <td>发货区</td>
+                                        <td>5%</td>
+                                        <td>存放已包装好的订单，等待物流公司取货</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h4>2.2 ABC分类管理</h4>
+                        <div class="report-content">
+                            <p>根据帕累托法则，将产品按照销售额和周转率分为A、B、C三类：</p>
+                            <div class="report-highlight">
+                                <strong>A类产品（20%）：</strong>高价值、高周转率的产品，如小型家具和热销家居用品<br>
+                                <strong>B类产品（30%）：</strong>中等价值、中等周转率的产品，如厨房用品和装饰品<br>
+                                <strong>C类产品（50%）：</strong>低价值、低周转率的产品，如配件和滞销品
+                            </div>
+                            <p>针对不同类别的产品，采用不同的存储策略和管理方式：</p>
+                            <ul>
+                                <li>A类产品：存放在靠近拣货区的位置，采用固定货位管理</li>
+                                <li>B类产品：存放在存储区中部，采用半固定货位管理</li>
+                                <li>C类产品：存放在存储区边缘，采用随机货位管理</li>
+                            </ul>
+                        </div>
+
+                        <h4>2.3 动线优化设计</h4>
+                        <div class="report-content">
+                            <p>根据订单处理流程，设计了U型动线布局，使员工的行走距离最小化：</p>
+                            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTQwIiBoZWlnaHQ9IjM2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImdyYWQtaW5saW5lLXdpZHRoIiB4MT0iMCIgeTE9IjAiIHgyPSI1NDAiIHkyPSIwIiB4Mj0iNTQwIiB5Mj0iMzYwIiB4MTAiIHkyPSIzNjAiIHg4Mj0iMCIgeTI9IjM2MCIgc3R5bGU9ImxpbmVhckdyYWRpZW50OiBub25lIi8+PC9kZWZzPjxwYXRoIGQ9Ik01MzAgMzUwaC0xMHYtMTBjMC0xMS4wNDYtOC45NTQtMjAtMjAtMjB2LTI4MGMwLTExLjA0Ni04Ljk1NC0yMC0yMC0yMEg3MGMtMTEuMDQ2IDAtMjAgOC45NTQtMjAgMjB2MjgwYzAgMTEuMDQ2IDguOTU0IDIwIDIwIDIwdjEwSDEyMHYtMTBoMzgwdi0xMCIgZmlsbD0iIzFFODhFNSIgZmlsbC1vcGFjaXR5PSIxIi8+PHBhdGggZD0iTTUwMCAzMjBoLTM2MHYtMjQwaDYwVjE2MEgzODB2MTAwaC0xMzB2NjBIMTcwVjE5MGgyODB2NjBIMEgzODB2MTAwaDYwVjMyMCIgZmlsbD0iIzE1NjVDMCIgZmlsbC1vcGFjaXR5PSIwLjgiLz48cGF0aCBkPSJNMTgwIDEwMGgtMDB2LTQwSDE4MHY0MCIgZmlsbD0iIzY2NiIgZmlsbC1vcGFjaXR5PSIwLjgiLz48cGF0aCBkPSJNMTQwIDEwMGgtMDB2LTQwSDE0MHY0MCIgZmlsbD0iIzY2NiIgZmlsbC1vcGFjaXR5PSIwLjgiLz48cGF0aCBkPSJNMjIwIDEwMGgtMDB2LTQwSDIyMHY0MCIgZmlsbD0iIzY2NiIgZmlsbC1vcGFjaXR5PSIwLjgiLz48L3N2Zz4=" alt="仓储动线布局图" class="report-image">
+                            <p>U型动线布局的优点在于：</p>
+                            <ul>
+                                <li>入口和出口在同一侧，便于货物的收发管理</li>
+                                <li>拣货路径短，减少员工行走距离</li>
+                                <li>各个作业区域靠近，便于协调和管理</li>
+                                <li>空间利用率高，适合小型仓储空间</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="report-section">
+                        <h3>三、实施效果分析</h3>
+                        <div class="report-content">
+                            <p>通过对优化前后的仓储运营数据进行对比分析，得到以下结果：</p>
+                            <table class="report-table">
+                                <thead>
+                                    <tr>
+                                        <th>指标</th>
+                                        <th>优化前</th>
+                                        <th>优化后</th>
+                                        <th>提升幅度</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>空间利用率</td>
+                                        <td>60%</td>
+                                        <td>85%</td>
+                                        <td>41.7%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>订单处理效率</td>
+                                        <td>80单/人/天</td>
+                                        <td>120单/人/天</td>
+                                        <td>50%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>拣货时间</td>
+                                        <td>15分钟/单</td>
+                                        <td>8分钟/单</td>
+                                        <td>46.7%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>库存周转率</td>
+                                        <td>6次/年</td>
+                                        <td>10次/年</td>
+                                        <td>66.7%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>库存准确率</td>
+                                        <td>92%</td>
+                                        <td>98%</td>
+                                        <td>6.5%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <p>分析结果表明，优化后的仓储布局方案在各个关键指标上都有显著提升，能够有效提高企业的运营效率和经济效益。</p>
+                        </div>
+                    </div>
+
+                    <div class="report-section">
+                        <h3>四、结论与建议</h3>
+                        <div class="report-conclusion">
+                            <h4>结论</h4>
+                            <p>本实训通过对小型电商企业仓储布局的设计与优化，证明了合理的仓储规划能够显著提升企业的运营效率和竞争力。U型动线布局、ABC分类管理和分区规划等策略的综合应用，能够有效解决小型电商企业面临的仓储管理问题。</p>
+                            
+                            <h4>建议</h4>
+                            <p>基于实训结果，对小型电商企业的仓储管理提出以下建议：</p>
+                            <ol>
+                                <li>定期进行仓储空间评估和优化，根据业务发展调整布局</li>
+                                <li>引入条码或RFID技术，提高库存管理的准确性和效率</li>
+                                <li>加强员工培训，提高仓储作业的标准化和规范化水平</li>
+                                <li>建立库存预警机制，避免缺货或积压现象的发生</li>
+                                <li>考虑使用仓储管理系统（WMS），实现仓储管理的信息化</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="report-section">
+                        <h3>参考文献</h3>
+                        <div class="report-content">
+                            <ol>
+                                <li>李菁, 曾德华, 陆玉馨. 电子商务物流管理[M]. 北京: 高等教育出版社, 2024.</li>
+                                <li>王健. 现代物流管理[M]. 北京: 清华大学出版社, 2023.</li>
+                                <li>刘志强. 电商仓储管理实务[M]. 上海: 上海交通大学出版社, 2022.</li>
+                                <li>国家邮政局. 中国快递发展报告(2024)[R]. 北京: 国家邮政局, 2024.</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <a href="projects.html" class="back-btn">返回项目展示</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>电子商务物流管理</h3>
+                    <p>主编团队：李菁、曾德华、陆玉馨</p>
+                    <p>联系方式：可联系出版社获取</p>
+                </div>
+                <div class="footer-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="syllabus.html">教学大纲</a></li>
+                        <li><a href="resources.html">学习资源</a></li>
+                        <li><a href="assignments.html">作业与测验</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 电子商务物流管理课程. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
